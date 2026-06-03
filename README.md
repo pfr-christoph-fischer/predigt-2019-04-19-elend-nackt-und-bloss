@@ -1,0 +1,3 @@
+# Elend, nackt und bloß
+
+Wer kann ermessen, wie tief menschliches Leid geht? Hilflos und voller Furcht stehen wir davor. "Mein Gott, mein Gott, warum hast du mich verlassen?" Wer so schreit, fühlt sich ganz allein. Doch Gott weicht dem tiefsten menschlichen Leid nicht aus...
